@@ -11,17 +11,32 @@ Thank you for contributing to a TriFetch repository. These defaults apply when a
 
 ## Branches and work items
 
-TriFetch team branches should include the Linear issue identifier:
+TriFetch team branches must identify the author, change type, Linear issue, and purpose:
 
 ```text
-eng-123-short-description
+<github-username>/<type>/pr-123-short-description
 ```
+
+Use one of these change types: `feature`, `fix`, `hotfix`, `chore`, `docs`, `refactor`, `test`, or `ci`.
+
+Examples:
+
+```text
+tanzil7890/feature/pr-123-add-authentication
+tanzil7890/fix/pr-124-handle-empty-response
+codex/refactor/pr-125-simplify-token-refresh
+devin/ci/pr-126-add-integration-tests
+```
+
+Use the lowercase Linear identifier in the branch name. Linear can automatically link the branch and resulting pull request because the identifier is present.
 
 Internal pull requests should include a closing Linear reference:
 
 ```text
-Fixes ENG-123
+Fixes PR-123
 ```
+
+Use `Part of PR-123` when an intermediate pull request contributes to an issue but must not complete it. Once the GitHub integration and team automations are enabled, Linear automatically moves a correctly linked issue through development, review, merge readiness, and completion. Do not rely on manual status changes during the normal pull-request workflow.
 
 External pull requests should reference the related public GitHub issue. A maintainer will create or link the internal Linear issue when necessary.
 

@@ -1,7 +1,21 @@
+## Linear issue — required
+
+<!--
+AUTOMATIC LINEAR SYNCHRONIZATION
+
+Enter one relationship below this comment:
+- Use the closing keyword `Fixes` followed by the real Linear issue identifier when this pull request completes the issue.
+- Use `Part of` followed by the real Linear issue identifier when this is an intermediate pull request that must not complete the issue.
+
+The identifier format is `PR-[number]`. A correctly linked issue automatically follows the pull request through development, review, merge readiness, and completion. Pull requests without a valid relationship will fail the required GitHub check.
+-->
+
+<!-- Enter the Linear relationship here. -->
+
 ## Motivation
 
 <!--
-WHY this change exists. Link to the Linear ticket if applicable.
+WHY this change exists.
 Even for small PRs, include one sentence explaining the problem or ask.
 -->
 

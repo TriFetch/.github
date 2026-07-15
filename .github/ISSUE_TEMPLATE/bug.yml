@@ -1,0 +1,82 @@
+name: Bug report
+description: Report reproducible incorrect or broken behavior
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a problem. Do not include secrets, PHI, real patient data, private customer information, or vulnerability details. Report security issues privately using SECURITY.md.
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: User impact
+      description: Who is affected and how severely?
+      placeholder: Describe the affected users and practical impact.
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Include version or commit, operating system, browser, deployment environment, and relevant configuration.
+      placeholder: Version, OS/browser, environment
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: Provide the smallest reliable sequence that reproduces the problem.
+      placeholder: |
+        1. Go to ...
+        2. Perform ...
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should have happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Redacted evidence
+      description: Add sanitized logs, screenshots, trace IDs, or links. Remove sensitive data before uploading.
+    validations:
+      required: false
+
+  - type: textarea
+    id: regression
+    attributes:
+      label: Regression information
+      description: Did this work before? If known, identify the last working version or likely change.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: I searched for an existing report before creating this issue.
+          required: true
+        - label: I removed secrets, PHI, real patient data, customer data, and vulnerability details.
+          required: true
+        - label: This is not a private security vulnerability report.
+          required: true

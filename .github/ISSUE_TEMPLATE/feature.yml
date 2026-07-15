@@ -1,0 +1,75 @@
+name: Feature request
+description: Propose a user or product capability
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the problem and desired outcome rather than only prescribing an implementation. Do not include PHI, real patient data, private customer information, credentials, or confidential product details.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What user or operational problem needs to be solved?
+      placeholder: Describe the problem, its frequency, and why it matters.
+    validations:
+      required: true
+
+  - type: textarea
+    id: users
+    attributes:
+      label: Affected users
+      description: Who experiences this problem?
+    validations:
+      required: true
+
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: What should become possible or improve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach
+      description: Optional implementation or interaction ideas.
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe current workarounds or other approaches.
+    validations:
+      required: false
+
+  - type: textarea
+    id: success
+    attributes:
+      label: Success criteria
+      description: How would we verify that the feature solves the problem?
+    validations:
+      required: true
+
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Security, privacy, or clinical considerations
+      description: Identify relevant permissions, data handling, safety, or regulatory concerns without including sensitive data.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmation
+      options:
+        - label: I searched for an existing request before creating this issue.
+          required: true
+        - label: I removed secrets, PHI, real patient data, customer data, and confidential information.
+          required: true
